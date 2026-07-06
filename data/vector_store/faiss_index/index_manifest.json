@@ -1,0 +1,15 @@
+{
+  "embedding_model": "demo-hash-embedding",
+  "embedding_dimensions": null,
+  "chunk_size": 500,
+  "chunk_overlap": 80,
+  "created_at": "2026-07-01T07:58:59.775292+00:00",
+  "chunk_count": 485,
+  "document_count": 4,
+  "document_files": [
+    "01_caict_large_model_deployment_roadmap_2024.txt",
+    "02_cnnic_genai_application_report_2024.txt",
+    "03_ai_large_model_development_ecosystem_2025.txt",
+    "04_tsinghua_press_rag_technical_chapter.txt"
+  ]
+}
